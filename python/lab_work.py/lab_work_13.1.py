@@ -10,11 +10,11 @@ for i in array:
 #question-2
 
 
-arr = [10, 20, 30, 40, 50]
+array = [10, 20, 30, 40, 50]
 
 total = 0
 
-for i in arr:
+for i in array:
     total = total + i
 
 print("Sum of array elements:", total)
@@ -22,55 +22,55 @@ print("Sum of array elements:", total)
 #question-3
 
 
-arr = [25, 10, 45, 5, 30]
+array = [25, 10, 45, 5, 30]
 
-maximum = max(arr)
-minimum = min(arr)
+maximum = max(array)
+minimum = min(array)
 
 print("Maximum value:", maximum)
 print("Minimum value:", minimum)
 
 #question-4
 
-arr = [10, 20, 30, 40, 50]
+array = [10, 20, 30, 40, 50]
 
-print("Original array:", arr)
+print("Original array:", array)
 
-arr.insert(2, 25)
+array.insert(2, 25)
 
-print("Array after insertion:", arr)
+print("Array after insertion:", array)
 
 #question-5
 
-arr = [10, 20, 30, 40, 50]
+array = [10, 20, 30, 40, 50]
 
-print("Original array:", arr)
+print("Original array:", array)
 
-arr.remove(30)
+array.remove(30)
 
-print("Array after deletion:", arr)
+print("Array after deletion:", array)
 
 
 #question-6
 
 
-arr = [10, 20, 30, 40, 50]
+array = [10, 20, 30, 40, 50]
 
-print("Original array:", arr)
+print("Original array:", array)
 
-arr[2] = 100
+array[2] = 100
 
-print("Updated array:", arr)
+print("Updated array:", array)
 
 
 #question-7
 
-arr = [10, 20, 30, 40, 50]
+array = [10, 20, 30, 40, 50]
 
 search = int(input("Enter element to search: "))
 
-if search in arr:
-    print("Element found at index:", arr.index(search))
+if search in array:
+    print("Element found at index:", array.index(search))
 else:
     print("Element not found")
 
@@ -78,27 +78,27 @@ else:
 #question-8
 
 
-arr1 = [10, 20, 30]
+array1 = [10, 20, 30]
 
-arr2 = [40, 50, 60]
+array2 = [40, 50, 60]
 
-arr3 = arr1 + arr2
+array3 = array1 + array2
 
-print("First array:", arr1)
-print("Second array:", arr2)
-print("Concatenated array:", arr3)
+print("First array:", array1)
+print("Second array:", array2)
+print("Concatenated array:", array3)
 
 
 #question-9
 
 
-arr = [50, 20, 40, 10, 30]
+array = [50, 20, 40, 10, 30]
 
-print("Original list:", arr)
+print("Original list:", array)
 
-arr.sort()
+array.sort()
 
-print("Sorted list:", arr)
+print("Sorted list:", array)
 
 
 
