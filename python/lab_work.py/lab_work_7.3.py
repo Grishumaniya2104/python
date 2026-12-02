@@ -67,6 +67,34 @@ if not found:
 
 #Question-4
 
+# Q.4: Update Student Marks
+
+students = [
+    {"id": 1, "name": "Rahul", "marks": 85},
+    {"id": 2, "name": "Priya", "marks": 92},
+    {"id": 3, "name": "Amit", "marks": 76},
+    {"id": 4, "name": "Neha", "marks": 88}
+]
+
+student_id = int(input("Enter student ID to update: "))
+
+found = False
+
+for student in students:
+    if student["id"] == student_id:
+        new_marks = int(input("Enter new marks: "))
+        student["marks"] = new_marks
+        found = True
+        print("Marks updated successfully.")
+        break
+
+if not found:
+    print("Student not found.")
+
+print("\nUpdated Student List:")
+for student in students:
+    print(student)
+
 
 students = [
     {"id": 1, "name": "Alice", "marks": 85},
@@ -123,6 +151,20 @@ for student in students:
     print(student)
 
 #Question-6
+
+students = [
+    {"id": 1, "name": "Rahul", "marks": 85},
+    {"id": 2, "name": "Priya", "marks": 92},
+    {"id": 3, "name": "Amit", "marks": 76},
+    {"id": 4, "name": "Neha", "marks": 88}
+]
+
+students.sort(key=lambda student: student["marks"], reverse=True)
+
+print("students Sorted by Marks (Descending):")
+
+for student in students:
+    print(student)
 
 #Question-7
 students = [

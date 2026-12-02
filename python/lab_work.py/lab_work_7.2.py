@@ -84,6 +84,25 @@ print()
 
 #Question-6
 
+numbers = input("Enter comma-separated numbers: ")
 
+
+num_list = numbers.split(",")
+
+num_list = [int(num) for num in num_list]
+
+num_set = set(num_list)
+
+num_tuple = tuple(num_list)
+
+print("List:", num_list)
+print("Set:", num_set)
+print("Tuple:", num_tuple)
 
 #Question-7
+
+numbers = {1, 2, 3, 4, 5}
+square_dict = {num: num ** 2 for num in numbers}
+
+print("Set:", numbers)
+print("Dictionary of Squares:", square_dict)
